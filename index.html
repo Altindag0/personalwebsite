@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efe Altındağ | Software Developer</title>
+    <meta name="description" content="Unity ve Web Development alanında projeler üreten geliştirici portföyü.">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+</head>
+<body>
+
+<canvas id="canvas-bg"></canvas>
+
+<nav id="navbar">
+    <div class="logo">EFE ALTINDAĞ</div>
+    <ul>
+        <li><a href="#home" data-lang-key="nav.home">Ana Sayfa</a></li>
+        <li><a href="#about" data-lang-key="nav.about">Hakkımda</a></li>
+        <li><a href="#projects" data-lang-key="nav.projects">Projeler</a></li>
+        <li><a href="#contact" data-lang-key="nav.contact">İletişim</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <div class="hero-content">
+        <p class="hero-greeting" data-lang-key="hero.greeting">Merhaba, ben</p>
+        <h1 class="hero-name">Efe Altındağ</h1>
+        <h2 id="typewriter" class="hero-role"></h2>
+        <p class="hero-sub" data-lang-key="hero.sub">Oyun teknolojileri ve modern web sistemleri geliştiriyorum. Temiz kod ve atmosferik deneyimler odak noktam.</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" data-lang-key="hero.btn.projects">Projelerimi Gör</a>
+            <a href="#contact" class="btn btn-outline" data-lang-key="hero.btn.contact">İletişime Geç</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="fade-in">
+    <div class="section-header">
+        <span class="section-number">01.</span>
+        <h2 class="section-title" data-lang-key="about.title">Hakkımda</h2>
+    </div>
+    <div class="about-container">
+        <div class="profile-img-card">
+            <div class="temp-profile">E.A.</div>
+        </div>
+        <div class="about-text">
+            <p data-lang-key="about.desc">
+                Yazılım geliştirme alanında kendimi özellikle oyun teknolojileri ve web sistemleri üzerine geliştiriyorum. 
+                Unity motoru ile atmosferik ve mekanik odaklı deneyimler üretirken, web ve backend tarafında modern, kullanıcı odaklı sistemler tasarlıyorum.
+            </p>
+
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <div class="skill-header">
+                        <h4>Unity / C#</h4>
+                        <span>85%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width:85%"></div></div>
+                </div>
+
+                <div class="skill-box">
+                    <div class="skill-header">
+                        <h4>HTML / CSS / JS</h4>
+                        <span>75%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width:75%"></div></div>
+                </div>
+
+                <div class="skill-box">
+                    <div class="skill-header">
+                        <h4>Python / AI</h4>
+                        <span>65%</span>
+                    </div>
+                    <div class="bar"><div class="fill" style="width:65%"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="fade-in">
+    <div class="section-header">
+        <span class="section-number">02.</span>
+        <h2 class="section-title" data-lang-key="projects.title">Projelerim</h2>
+    </div>
+    
+    <div class="projects-grid">
+        <div class="project-card" data-project="ps1-horror">
+            <div class="project-img"><img src="img/dw.png" alt="Horror Game"></div>
+            <div class="card-info">
+                <span class="project-category" data-lang-key="projects.ps1.category">Oyun Geliştirme</span>
+                <h3 data-lang-key="projects.ps1.title">PS1 Style Horror Game</h3>
+                <div class="card-buttons"><button class="btn-text"><span data-lang-key="projects.btn.inspect">İncele</span> <i class="fas fa-arrow-down"></i></button></div>
+            </div>
+        </div>
+
+        <div class="project-card" data-project="samurai-web">
+            <div class="project-img"><img src="img/samuraibg.png" alt="Samurai Web"></div>
+            <div class="card-info">
+                <span class="project-category" data-lang-key="projects.samurai.category">Web Geliştirme</span>
+                <h3 data-lang-key="projects.samurai.title">The Way of Samurai Website</h3>
+                <div class="card-buttons"><button class="btn-text"><span data-lang-key="projects.btn.inspect">İncele</span> <i class="fas fa-arrow-down"></i></button></div>
+            </div>
+        </div>
+
+        <div class="project-card" data-project="jarvis-ai">
+            <div class="project-img"><img src="img/jarv.png" alt="Jarvis AI"></div>
+            <div class="card-info">
+                <span class="project-category" data-lang-key="projects.jarvis.category">Python / Yapay Zeka</span>
+                <h3 data-lang-key="projects.jarvis.title">Jarvis Voice Assistant</h3>
+                <div class="card-buttons"><button class="btn-text"><span data-lang-key="projects.btn.inspect">İncele</span> <i class="fas fa-arrow-down"></i></button></div>
+            </div>
+        </div>
+
+        <div class="project-card" data-project="archiver-game">
+            <div class="project-img"><img src="img/tar.png" alt="The Archiver Game"></div>
+            <div class="card-info">
+                <span class="project-category" data-lang-key="projects.archiver.category">Oyun Geliştirme</span>
+                <h3 data-lang-key="projects.archiver.title">The Archiver Game</h3>
+                <div class="card-buttons"><button class="btn-text"><span data-lang-key="projects.btn.inspect">İncele</span> <i class="fas fa-arrow-down"></i></button></div>
+            </div>
+        </div>
+
+        <div class="project-card" data-project="image-downloader">
+            <div class="project-img"><img src="img/ee.png" alt="Image Downloader"></div>
+            <div class="card-info">
+                <span class="project-category" data-lang-key="projects.downloader.category">Tarayıcı Eklentisi</span>
+                <h3 data-lang-key="projects.downloader.title">High-Res Image Downloader</h3>
+                <div class="card-buttons"><button class="btn-text"><span data-lang-key="projects.btn.inspect">İncele</span> <i class="fas fa-arrow-down"></i></button></div>
+            </div>
+        </div>
+
+        <div class="project-card" data-project="csdle">
+            <div class="project-img"><img src="img/csd.png" alt="CSdle"></div>
+            <div class="card-info">
+                <span class="project-category" data-lang-key="projects.csdle.category">Web Oyunu</span>
+                <h3 data-lang-key="projects.csdle.title">CSdle - Daily CS2 Trivia</h3>
+                <div class="card-buttons"><button class="btn-text"><span data-lang-key="projects.btn.inspect">İncele</span> <i class="fas fa-arrow-down"></i></button></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project-showcase" class="showcase-section">
+        <div class="showcase-header">
+            <span class="section-number">02.1</span>
+            <h2 id="showcase-title" class="section-title" style="margin-bottom: 0;">Proje Adı</h2>
+            <button id="close-showcase" class="btn-close"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div class="showcase-content">
+            <div class="showcase-image-wrapper">
+                <img id="showcase-img" src="" alt="Proje Detay">
+            </div>
+            
+            <div class="showcase-text">
+                <div id="showcase-tags" class="showcase-tags"></div>
+                <p id="showcase-desc">Proje detayları buraya gelecek...</p>
+                <div id="showcase-links" class="showcase-links"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="fade-in">
+    <div class="contact-wrapper">
+        <div class="contact-info-side">
+            <div class="section-header">
+                <span class="section-number">04.</span>
+                <h2 class="section-title" data-lang-key="contact.title">iletişim</h2>
+            </div>
+            
+            <h3 class="contact-subtitle" data-lang-key="contact.subtitle">Bana Ulaşın</h3>
+            <p class="contact-desc" data-lang-key="contact.desc">Benimle iletişime geçmek isterseniz, formu doldurabilir veya direkt olarak e-posta adresimden bana yazabilirsiniz.</p>
+            
+            <div class="contact-details">
+                <div class="detail-item">
+                    <h4 data-lang-key="contact.email.label">EMAİL</h4>
+                    <a href="mailto:mail@mail.com" class="detail-link">altindagsadikefe@gmail.com</a>
+                </div>
+                <div class="detail-item">
+                    <h4 data-lang-key="contact.location.label">KONUM</h4>
+                    <p data-lang-key="contact.location.value">Almanya / Türkiye</p>
+                </div>
+                <div class="detail-item">
+                    <h4 data-lang-key="contact.discord.label">DİSCORD</h4>
+                    <p>Altindag</p>
+                </div>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/Altindag0"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+
+        <div class="contact-form-side">
+    <form action="https://formsubmit.co/altindagsadikfe@gmail.com" method="POST" class="contact-form">
+        
+        <input type="hidden" name="_captcha" value="false">
+        
+        <div class="form-group">
+            <label for="name" data-lang-key="contact.form.name.label">Adınız</label>
+            <input type="text" id="name" name="name" data-lang-key="contact.form.name.placeholder" placeholder="Adınızı girin" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email" data-lang-key="contact.form.email.label">Email</label>
+            <input type="email" id="email" name="email" data-lang-key="contact.form.email.placeholder" placeholder="Email adresinizi girin" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="message" data-lang-key="contact.form.message.label">Mesaj</label>
+            <textarea id="message" name="message" rows="5" data-lang-key="contact.form.message.placeholder" placeholder="Mesajınızı yazın" required></textarea>
+        </div>
+        
+        <button type="submit" class="btn-submit" data-lang-key="contact.form.submit">Gönder</button>
+    </form>
+</div>
+    </div>
+</section>
+
+<footer>
+    <p data-lang-key="footer.text">© 2026 Efe Altındağ | Tüm Hakları Saklıdır.</p>
+</footer>
+
+<div class="lang-switcher">
+    <button id="lang-btn" class="lang-btn">
+        <i class="fas fa-globe"></i> <span id="current-lang-text">TR</span> <i class="fas fa-chevron-up"></i>
+    </button>
+    <ul id="lang-menu" class="lang-menu">
+        <li data-lang="tr"><span class="fi fi-tr"></span> Türkçe (TR)</li>
+        <li data-lang="en"><span class="fi fi-gb"></span> English (EN)</li>
+        <li data-lang="de"><span class="fi fi-de"></span> Deutsch (DE)</li>
+    </ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<script src="script.js"></script>
+</body>
+</html>
